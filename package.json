@@ -1,0 +1,17 @@
+{
+  "name": "ai-model-router",
+  "version": "1.0.0",
+  "description": "Multi-provider LLM router with automatic waterfall fallback — Claude, OpenAI, Gemini, OpenRouter, LM Studio",
+  "main": "src/model-router.ts",
+  "scripts": {
+    "demo": "npx ts-node demo.ts"
+  },
+  "keywords": ["ai", "llm", "router", "fallback", "anthropic", "openai", "gemini", "typescript"],
+  "author": "Mike Cutillo",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0"
+  }
+}
